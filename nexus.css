@@ -1,0 +1,284 @@
+* {
+    margin: 0;
+    padding: 0;
+    border-spacing: border-box;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+nav .logo {
+    width: 150px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+nav ul li {
+    cursor: pointer;
+    color: #333;
+    font-weight: bold;
+}
+nav ul li:hover {
+    color: green;
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 0;
+    background-color: #eee;
+}
+
+.hero h1 {
+    font-size: 52px;
+    text-align: center;
+    line-height: 1;
+}
+
+.hero h1 span {
+    color: green;
+}
+
+.hero p {
+     color: rgb(228, 148, 0);
+     padding-top: 20px;
+}
+
+
+
+
+
+.sectionabout{
+    
+    padding: 20px;
+    border-right: 5px solid  green;
+    border-left: 5px solid  green;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-evenly;
+    gap: 30px;
+    align-items: center;
+    margin-left: 10px;
+    margin-right: 10px;
+    
+    
+}
+
+.sectionabout .aboutcontent{
+   text-align: justify;
+   width: 70%;
+   border-radius: 10px;
+   background-color: #333;
+   color: #fff;
+   font-family: Arial, sans-serif;
+   padding: 20px;
+   
+    
+}
+img{
+   /*order-radius: 50px*/
+    
+}
+
+.imageabout{
+    border-radius: 30px;
+    overflow: hidden;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+  /*box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); */
+  padding-left: 40px;
+   
+}
+.about-button {
+    padding: 10px 20px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.about-button:hover {
+    background-color: orange;
+    color: white;
+    cursor: pointer;
+}
+
+#button{
+    
+    margin-top: 20px;
+    color: black;
+    background-color: #fff;
+}
+
+#button :hover{
+    background-color: green;
+    color: white;
+    cursor: pointer;
+}
+.sectionabout .imageabout{
+width: 100%;
+max-width: 1000px;
+margin: auto;
+
+ 
+
+}
+
+#nexus-text{
+    font-weight: 500;
+    font-size: 25px;
+
+}
+.section .service{
+    padding: 20px;
+    
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-left: 5px solid  green;
+     border-right: 5px solid  green;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    background-color: orange;
+    color: black;
+    border-radius: 10px;
+}
+.section .service:hover {
+    background-color: green;
+    color: white;
+    cursor: pointer;
+}
+    
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    background: green;
+    color: white;
+    border-radius: 10px;
+}
+
+/* ====== Services Section ====== */
+.section.service {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 30px;
+}
+
+
+/* ====== Gallery Section ====== */
+.gallery {
+    padding: 40px 20px;
+    background: #f9f9f9;
+}
+
+.gallery .images {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.gallery .images img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.gallery .images img:hover {
+    transform: scale(1.05);
+}
+
+
+/* ====== Contact Section ====== */
+.contact {
+    padding: 50px 20px;
+    background: #eee;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.contact-form label {
+    font-weight: bold;
+}
+
+.form-input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.form-button {
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background: green;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.form-button:hover {
+    background: orange;
+}
+
+.contact-info {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+
+/* ====== Responsive tweaks ====== */
+@media (max-width: 768px) {
+    nav ul {
+        gap: 15px;
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .sectionabout {
+        flex-direction: column;
+    }
+
+    .contact {
+        grid-template-columns: 1fr;
+    }
+}
+
+
